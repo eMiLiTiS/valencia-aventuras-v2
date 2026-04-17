@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Valencia Tierra Aventuras — Vías ferratas, barranquismo y kayak en la Comunitat Valenciana con guía certificado. Más de 15 años de experiencia." />
+  <meta name="keywords" content="vías ferratas valencia, barranquismo valencia, kayak valencia, aventura valencia, guía certificado" />
+  <meta property="og:title" content="Valencia Tierra Aventuras — Aventura real. Sin filtros." />
+  <meta property="og:description" content="Vías ferratas, barranquismo y kayak en la Comunitat Valenciana con guía certificado y 15 años de rutas." />
+  <meta property="og:type" content="website" />
+  <title>Valencia Tierra Aventuras — Aventura Real</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Spectral:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="Inicio">
+        <span class="navbar__logo-text">VTA</span>
+        <span class="navbar__logo-sub">Valencia Tierra Aventuras</span>
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#actividades" class="navbar__link">Actividades</a></li>
+        <li><a href="#sobre-juan" class="navbar__link">Guía</a></li>
+        <li><a href="#proceso" class="navbar__link">Cómo funciona</a></li>
+        <li><a href="#contacto" class="navbar__link">Contacto</a></li>
+      </ul>
+      <a href="https://wa.me/34679126602?text=Hola%20Juan%2C%20quiero%20reservar%20una%20aventura" class="btn btn--primary navbar__cta" target="_blank" rel="noopener">Reservar</a>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero" aria-label="Portada">
+    <div class="hero__bg">
+      <div class="hero__overlay"></div>
+      <div class="hero__grain"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Comunitat Valenciana</p>
+      <h1 class="hero__title">
+        Aventura<br>real.<br>
+        <span class="hero__title--accent">Sin filtros.</span>
+      </h1>
+      <p class="hero__subtitle">Vías ferratas, barranquismo y kayak con guía certificado y 15 años de rutas.</p>
+      <div class="hero__actions">
+        <a href="https://wa.me/34679126602?text=Hola%20Juan%2C%20quiero%20reservar%20una%20aventura" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+          Reserva tu aventura
+          <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#actividades" class="btn btn--ghost btn--lg">Ver actividades</a>
+      </div>
+    </div>
+    <a href="#confianza" class="hero__scroll" aria-label="Ir a la siguiente sección">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- BARRA DE CONFIANZA -->
+  <section class="trust-bar" id="confianza" aria-label="Datos de confianza">
+    <div class="container">
+      <ul class="trust-bar__list">
+        <li class="trust-bar__item">
+          <span class="trust-bar__number">15+</span>
+          <span class="trust-bar__label">años de experiencia</span>
+        </li>
+        <li class="trust-bar__sep" aria-hidden="true">·</li>
+        <li class="trust-bar__item">
+          <span class="trust-bar__number">500+</span>
+          <span class="trust-bar__label">aventuras realizadas</span>
+        </li>
+        <li class="trust-bar__sep" aria-hidden="true">·</li>
+        <li class="trust-bar__item">
+          <span class="trust-bar__number">100%</span>
+          <span class="trust-bar__label">guía titulado</span>
+        </li>
+        <li class="trust-bar__sep" aria-hidden="true">·</li>
+        <li class="trust-bar__item">
+          <span class="trust-bar__number">0</span>
+          <span class="trust-bar__label">incidentes graves</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ACTIVIDADES -->
+  <section class="actividades" id="actividades" aria-labelledby="actividades-title">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-eyebrow">Lo que hacemos</p>
+        <h2 class="section-title" id="actividades-title">Elige tu aventura</h2>
+      </header>
+      <div class="actividades__grid">
+
+        <article class="card card--actividad" style="--card-img: url('assets/img/via-ferrata.jpg')">
+          <div class="card__img-wrap">
+            <div class="card__img"></div>
+            <div class="card__img-overlay"></div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag">12+ años</span>
+              <span class="tag">3–5h</span>
+              <span class="tag">Nivel medio</span>
+            </div>
+            <h3 class="card__title">Vía Ferrata</h3>
+            <p class="card__desc">Ascensos equipados con cables y grapas en la roca natural valenciana. Adrenalina con seguridad total.</p>
+            <p class="card__rutas">La Mulatica · Ponoix · La Mina · Norte del Cid · Fuente Godalla</p>
+            <a href="#contacto" class="btn btn--ghost btn--sm">Ver rutas</a>
+          </div>
+        </article>
+
+        <article class="card card--actividad" style="--card-img: url('assets/img/barranquismo.jpg')">
+          <div class="card__img-wrap">
+            <div class="card__img"></div>
+            <div class="card__img-overlay"></div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag">12+ años</span>
+              <span class="tag">4–6h</span>
+              <span class="tag">Nivel medio-alto</span>
+            </div>
+            <h3 class="card__title">Barranquismo</h3>
+            <p class="card__desc">Rappel, saltos y aguas bravas por los barrancos más espectaculares de la Comunitat Valenciana.</p>
+            <p class="card__rutas">Bco Soler · Bco Infern · Bco Pas Tancat · Salto de Flix</p>
+            <a href="#contacto" class="btn btn--ghost btn--sm">Ver rutas</a>
+          </div>
+        </article>
+
+        <article class="card card--actividad" style="--card-img: url('assets/img/kayak.jpg')">
+          <div class="card__img-wrap">
+            <div class="card__img"></div>
+            <div class="card__img-overlay"></div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag">8+ años</span>
+              <span class="tag">2–4h</span>
+              <span class="tag">Nivel inicial</span>
+            </div>
+            <h3 class="card__title">Kayak</h3>
+            <p class="card__desc">Rema por ríos y embalses naturales. La actividad perfecta para iniciarse en la aventura acuática.</p>
+            <p class="card__rutas">Río Mijares · Río Turia · Río Cabriel · Contreras · El Chorro</p>
+            <a href="#contacto" class="btn btn--ghost btn--sm">Ver rutas</a>
+          </div>
+        </article>
+
+        <article class="card card--actividad" style="--card-img: url('assets/img/multiaventura.jpg')">
+          <div class="card__img-wrap">
+            <div class="card__img"></div>
+            <div class="card__img-overlay"></div>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag">8+ años</span>
+              <span class="tag">Todo el día</span>
+              <span class="tag">Grupos</span>
+            </div>
+            <h3 class="card__title">Multiaventura</h3>
+            <p class="card__desc">Combinaciones a medida: vía ferrata + kayak, barranquismo + senderismo. Para grupos y empresas.</p>
+            <p class="card__rutas">Diseño personalizado · Empresas · Familias · Despedidas</p>
+            <a href="#contacto" class="btn btn--ghost btn--sm">Ver rutas</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE JUAN -->
+  <section class="sobre-juan" id="sobre-juan" aria-labelledby="juan-title">
+    <div class="container">
+      <div class="sobre-juan__grid">
+        <div class="sobre-juan__img-col">
+          <div class="sobre-juan__img-wrap">
+            <img src="assets/img/juan-guia.jpg" alt="Juan Cócera, guía certificado de aventura en Valencia" class="sobre-juan__img" loading="lazy" />
+            <div class="sobre-juan__img-deco" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="sobre-juan__content">
+          <p class="section-eyebrow">El guía</p>
+          <h2 class="section-title" id="juan-title">Soy Juan Cócera</h2>
+          <blockquote class="sobre-juan__quote">
+            "No soy una empresa. Soy Juan Cócera, guía certificado y apasionado de la naturaleza valenciana desde hace 15 años. Cada salida la diseño yo y la dirijo yo. Tu seguridad y tu experiencia son mi reputación."
+          </blockquote>
+          <ul class="sobre-juan__credenciales">
+            <li class="credencial">
+              <svg class="credencial__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Guía titulado federado</span>
+            </li>
+            <li class="credencial">
+              <svg class="credencial__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              <span>15+ años de experiencia en rutas valencianas</span>
+            </li>
+            <li class="credencial">
+              <svg class="credencial__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Equipamiento homologado e inspeccionado</span>
+            </li>
+            <li class="credencial">
+              <svg class="credencial__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+              <span>Grupos reducidos — máxima atención personal</span>
+            </li>
+            <li class="credencial">
+              <svg class="credencial__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
+              <span>Seguro de responsabilidad civil incluido</span>
+            </li>
+          </ul>
+          <a href="https://wa.me/34679126602?text=Hola%20Juan%2C%20quiero%20más%20información" class="btn btn--primary" target="_blank" rel="noopener">
+            Hablar con Juan
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="proceso" id="proceso" aria-labelledby="proceso-title">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-eyebrow">Simple y directo</p>
+        <h2 class="section-title" id="proceso-title">Cómo funciona</h2>
+      </header>
+      <ol class="proceso__steps">
+        <li class="proceso__step">
+          <span class="proceso__num" aria-hidden="true">01</span>
+          <div class="proceso__content">
+            <h3 class="proceso__step-title">Elige tu actividad</h3>
+            <p class="proceso__step-desc">Filtra por tipo, nivel o edad del grupo. Si tienes dudas, cuéntame y te recomiendo la mejor opción.</p>
+          </div>
+        </li>
+        <li class="proceso__step">
+          <span class="proceso__num" aria-hidden="true">02</span>
+          <div class="proceso__content">
+            <h3 class="proceso__step-title">Reserva por WhatsApp</h3>
+            <p class="proceso__step-desc">Escríbeme directamente. Respondo en menos de 2 horas en horario laboral y confirmo tu plaza al momento.</p>
+          </div>
+        </li>
+        <li class="proceso__step">
+          <span class="proceso__num" aria-hidden="true">03</span>
+          <div class="proceso__content">
+            <h3 class="proceso__step-title">Nos vemos en la ruta</h3>
+            <p class="proceso__step-desc">Todo el equipamiento incluido. Solo tienes que aparecer con ganas de aventura.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="proceso__cta">
+        <a href="https://wa.me/34679126602?text=Hola%20Juan%2C%20quiero%20empezar" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Empezar ahora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonios" id="testimonios" aria-labelledby="testimonios-title">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-eyebrow">Lo que dicen</p>
+        <h2 class="section-title" id="testimonios-title">Aventuras reales</h2>
+      </header>
+      <div class="testimonios__grid">
+
+        <blockquote class="testimonio">
+          <p class="testimonio__text">"Hicimos la vía ferrata de La Mulatica con Juan y fue una experiencia brutal. Tiene una paciencia enorme con los novatos y en ningún momento te sientes en peligro. Lo mejor fue que éramos solo 4 personas, así que el trato fue totalmente personalizado."</p>
+          <footer class="testimonio__footer">
+            <cite class="testimonio__autor">Carlos M.</cite>
+            <span class="testimonio__actividad">Vía Ferrata · Grupo familiar</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonio">
+          <p class="testimonio__text">"Organizamos la despedida de soltera de mi hermana con barranquismo y kayak en el mismo día. Juan lo coordinó todo a la perfección. Nunca había visto a 12 mujeres tan felices y agotadas al mismo tiempo. Volvemos seguro."</p>
+          <footer class="testimonio__footer">
+            <cite class="testimonio__autor">Laura P.</cite>
+            <span class="testimonio__actividad">Multiaventura · Despedida de soltera</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonio">
+          <p class="testimonio__text">"Lo contraté para el team building de empresa. 20 personas de distintos niveles físicos y Juan encontró actividades para que todos disfrutaran. La organización fue impecable y el precio muy razonable para lo que ofrecen."</p>
+          <footer class="testimonio__footer">
+            <cite class="testimonio__autor">Raúl S.</cite>
+            <span class="testimonio__actividad">Multiaventura · Team building empresa</span>
+          </footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GRUPOS Y EMPRESAS -->
+  <section class="grupos" id="grupos" aria-labelledby="grupos-title">
+    <div class="container">
+      <div class="grupos__inner">
+        <div class="grupos__content">
+          <p class="section-eyebrow">Grupos y empresas</p>
+          <h2 class="section-title" id="grupos-title">¿Salida en grupo?<br>Lo diseño a medida.</h2>
+          <p class="grupos__desc">Eventos de empresa, despedidas, salidas familiares o grupos de amigos. Cuéntame el tamaño del grupo, las edades y el nivel de aventura que buscáis — me encargo de todo.</p>
+          <ul class="grupos__list">
+            <li>Grupos desde 4 hasta 25 personas</li>
+            <li>Combinación de actividades en un mismo día</li>
+            <li>Presupuesto personalizado sin compromiso</li>
+            <li>Equipamiento incluido para todos</li>
+          </ul>
+          <a href="https://wa.me/34679126602?text=Hola%20Juan%2C%20quiero%20organizar%20una%20salida%20en%20grupo" class="btn btn--primary" target="_blank" rel="noopener">Cuéntame tu grupo</a>
+        </div>
+        <div class="grupos__deco" aria-hidden="true">
+          <span class="grupos__deco-num">25</span>
+          <span class="grupos__deco-label">personas máx.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOSTENIBILIDAD -->
+  <section class="sostenibilidad" id="sostenibilidad" aria-labelledby="sos-title">
+    <div class="container">
+      <header class="section-header section-header--center">
+        <p class="section-eyebrow">Compromiso</p>
+        <h2 class="section-title" id="sos-title">Aventura responsable</h2>
+      </header>
+      <div class="sos__grid">
+        <div class="sos__item">
+          <svg class="sos__icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>
+          <h3 class="sos__title">Zero waste</h3>
+          <p class="sos__desc">Salimos sin dejar rastro. Cada participante es responsable de sus residuos y trabajamos con materiales duraderos.</p>
+        </div>
+        <div class="sos__item">
+          <svg class="sos__icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12m0 0C12 6 7 5 7 5s1 5 5 7zm0 0c0-6 5-7 5-7s-1 5-5 7"/></svg>
+          <h3 class="sos__title">Rutas de impacto mínimo</h3>
+          <p class="sos__desc">Diseño rutas que respetan la fauna y la flora local. El entorno natural es nuestro mayor activo.</p>
+        </div>
+        <div class="sos__item">
+          <svg class="sos__icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <h3 class="sos__title">Proveedores locales</h3>
+          <p class="sos__desc">Colaboro con empresas y productores de la Comunitat Valenciana para mantener la economía local activa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="contacto-title">
+    <div class="container">
+      <div class="contacto__grid">
+        <div class="contacto__info">
+          <p class="section-eyebrow">Contacto</p>
+          <h2 class="section-title" id="contacto-title">¿Hablamos?</h2>
+          <p class="contacto__desc">Respondo en menos de 2 horas en horario laboral. Si tienes dudas sobre qué actividad elegir, cuéntame y te ayudo a decidir.</p>
+          <ul class="contacto__datos">
+            <li class="contacto__dato">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.2 2 2 0 012.22 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+              <a href="tel:+34679126602" class="contacto__link">679 12 66 02</a>
+            </li>
+            <li class="contacto__dato">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:juancarloscocera76@gmail.com" class="contacto__link">juancarloscocera76@gmail.com</a>
+            </li>
+            <li class="contacto__dato">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>C/ Banda Primitiva de Paiporta, 2 — 46200 Paiporta, Valencia</span>
+            </li>
+            <li class="contacto__dato">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Lun–Vie 9–19h · Sáb 9–14h</span>
+            </li>
+          </ul>
+          <a href="https://wa.me/34679126602?text=Hola%20Juan%2C%20quiero%20más%20información%20sobre%20una%20actividad" class="btn btn--whatsapp" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+
+        <div class="contacto__form-col">
+          <form class="form" id="contactForm" novalidate aria-label="Formulario de contacto">
+            <div class="form__group">
+              <label class="form__label" for="nombre">Nombre</label>
+              <input class="form__input" type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="given-name" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="actividad">Actividad de interés</label>
+              <select class="form__input form__select" id="actividad" name="actividad" required>
+                <option value="" disabled selected>Selecciona una actividad</option>
+                <option value="via-ferrata">Vía Ferrata</option>
+                <option value="barranquismo">Barranquismo</option>
+                <option value="kayak">Kayak</option>
+                <option value="multiaventura">Multiaventura / Grupo</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="fecha">Fecha aproximada</label>
+              <input class="form__input" type="date" id="fecha" name="fecha" />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="telefono">Teléfono o email</label>
+              <input class="form__input" type="text" id="telefono" name="telefono" placeholder="Para contactarte" autocomplete="tel" required />
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar consulta
+              <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="form__note">O si prefieres respuesta inmediata, escríbeme por WhatsApp.</p>
+            <div class="form__success" id="formSuccess" role="alert" aria-live="polite">
+              Mensaje enviado. Juan te contactará en menos de 2 horas.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <p class="footer__logo">VTA</p>
+          <p class="footer__tagline">Valencia Tierra Aventuras</p>
+          <p class="footer__copy">Paiporta, Valencia</p>
+        </div>
+        <nav class="footer__nav" aria-label="Navegación del pie">
+          <a href="#actividades" class="footer__link">Actividades</a>
+          <a href="#sobre-juan" class="footer__link">El guía</a>
+          <a href="#contacto" class="footer__link">Contacto</a>
+        </nav>
+        <div class="footer__social">
+          <a href="https://instagram.com" class="footer__social-link" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://facebook.com" class="footer__social-link" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__legal">© 2025 Valencia Tierra Aventuras · <a href="#" class="footer__link">Política de privacidad</a> · <a href="#" class="footer__link">Aviso legal</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP STICKY (MOBILE) -->
+  <a href="https://wa.me/34679126602?text=Hola%20Juan%2C%20quiero%20reservar%20una%20aventura" class="whatsapp-sticky" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
